@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Little Things — Thoughtful objects for everyday rituals',
-  description: 'Shop thoughtfully made ceramics, home fragrance, textiles, and everyday objects from independent makers across India.',
+  title: 'Little Wonders — A quiz for your curious side',
+  description: 'Six small questions about the big, beautiful world around us. Take a curious little quiz and see what you know.',
   generator: 'v0.app',
   icons: {
     icon: [

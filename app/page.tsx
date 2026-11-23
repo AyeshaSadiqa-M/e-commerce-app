@@ -1,5 +1,5 @@
-import Shop from '@/components/shop'
+import Quiz from '@/components/quiz'
 
 export default function Page() {
-  return <Shop />
+  return <Quiz />
 }
