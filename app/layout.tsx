@@ -3,8 +3,8 @@ import type { Metadata, Viewport } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Little Things — Thoughtful objects for everyday rituals',
-  description: 'Shop thoughtfully made ceramics, home fragrance, textiles, and everyday objects from independent makers across India.',
+  title: 'Paper Habit — Little things for your everyday',
+  description: 'Thoughtful stationery for lists, letters, and late ideas. Find your next favorite notebook, pen, or desk lamp at Paper Habit.',
   generator: 'v0.app',
   icons: {
     icon: [
@@ -26,11 +26,8 @@ export const metadata: Metadata = {
 }
 
 export const viewport: Viewport = {
-  colorScheme: 'light dark',
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: 'white' },
-    { media: '(prefers-color-scheme: dark)', color: 'black' },
-  ],
+  colorScheme: 'light',
+  themeColor: '#f7f6f0',
 }
 
 export default function RootLayout({
